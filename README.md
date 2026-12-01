@@ -15,3 +15,5 @@ I'm particularly interested in:
 Always happy to connect with researchers and engineers in the ML space.
 
 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/alexey-demyanchuk/)
+
+Also exploring as [mindnbytes](https://github.com/mindnbytes).
